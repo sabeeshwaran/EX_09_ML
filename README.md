@@ -102,9 +102,6 @@ dt.predict([[5,6]])
 
 <img width="713" height="103" alt="image" src="https://github.com/user-attachments/assets/b7cff12a-5119-4791-b9d7-075658678d11" />
 
-## Y_Pred:
-<img width="715" height="53" alt="image" src="https://github.com/user-attachments/assets/cc364ffd-f6cf-46a2-81f7-314675eadba1" />
-
 ## MSE:
 <img width="720" height="25" alt="image" src="https://github.com/user-attachments/assets/ae71b6d6-72f3-44d4-bee9-495d9b888876" />
 
